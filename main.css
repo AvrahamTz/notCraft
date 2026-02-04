@@ -1,0 +1,117 @@
+#main {
+    display: grid;
+    grid-template: repeat(30, 48px) / repeat(100, 48px);
+}
+
+.cell {
+    background-color: rgb(135, 206, 235);
+    background-size: cover;
+}
+
+.cell:hover{
+    border: 1px solid black;
+}
+
+.leaf {
+    background-image: url("https://guileless-pegasus-d698c6.netlify.app/blocks/oak-leaves.webp");
+}
+
+.tree {
+    background-image: url("https://guileless-pegasus-d698c6.netlify.app/blocks/oak-log.webp");
+}
+
+.grass {
+    background-image: url("https://guileless-pegasus-d698c6.netlify.app/blocks/grass.webp");
+}
+
+.dirt {
+    background-image: url("https://guileless-pegasus-d698c6.netlify.app/blocks/dirt.webp");
+}
+
+.stone {
+    background-image: url("https://guileless-pegasus-d698c6.netlify.app/blocks/stone.webp");
+}
+
+.bedrock {
+    background-image: url("https://guileless-pegasus-d698c6.netlify.app/blocks/bedrock.webp");
+}
+
+#inventory {
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    top: 55px;
+    margin-left: 15px;
+}
+
+.inventory {
+    margin-top: 8px;
+    width: 41px;
+    height: 41px;
+    background-size: cover;
+    color:red;
+    text-align: center;
+    place-content: center;
+}
+
+.shears {
+    background-image: url("https://guileless-pegasus-d698c6.netlify.app/blocks/shears.webp");
+}
+
+.diamond-pickaxe {
+    background-image: url("https://guileless-pegasus-d698c6.netlify.app/blocks/diamond-pickaxe.webp");
+}
+
+.diamond-axe {
+    background-image: url("https://guileless-pegasus-d698c6.netlify.app/blocks/diamond-axe.webp");
+}
+
+.diamond-shovel {
+    background-image: url("https://guileless-pegasus-d698c6.netlify.app/blocks/diamond-shovel.webp");
+}
+
+.leafB {
+    background-image: url("https://guileless-pegasus-d698c6.netlify.app/blocks/oak-leaves.webp");
+}
+
+.treeB {
+    background-image: url("https://guileless-pegasus-d698c6.netlify.app/blocks/oak-log.webp");
+}
+
+.grassB {
+    background-image: url("https://guileless-pegasus-d698c6.netlify.app/blocks/grass.webp");
+}
+
+.dirtB {
+    background-image: url("https://guileless-pegasus-d698c6.netlify.app/blocks/dirt.webp");
+}
+
+.stoneB {
+    background-image: url("https://guileless-pegasus-d698c6.netlify.app/blocks/stone.webp");
+}
+
+.bedrockB {
+    background-image: url("https://guileless-pegasus-d698c6.netlify.app/blocks/bedrock.webp");
+}
+#side-menu {
+    margin-left: 1rem;
+    width: fit-content;
+    flex-direction: column;
+    position: absolute;
+}
+
+#side-menu button{
+    font-size: 1rem;
+}
+button {
+    background-color: #A0A0A0; 
+    border: 2px solid #707070; 
+    border-radius: 4px;
+    color: white;
+    padding: 8px 16px;
+    text-align: center;
+    cursor: pointer;
+    font-family: inherit;
+    box-shadow: 0px 3px 1px #707070;
+    margin: 0.5rem 0;
+}
